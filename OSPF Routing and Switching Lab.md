@@ -52,7 +52,3 @@ Use the VPCS nodes with `ping` and `trace` to validate end-to-end connectivity a
 
 - `ospf-routing-and-switching-lab.gns3project` — portable GNS3 project archive
 - `README.md` — project overview and usage instructions
-
-## License
-
-This project is provided for educational and lab practice purposes.
